@@ -1,0 +1,6 @@
+{
+  "name": "Tosty Café & Bakery",
+  "description": "Warm artisan café and bakery offering freshly baked breads, pastries, custom cakes, and handcrafted specialty coffee.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
